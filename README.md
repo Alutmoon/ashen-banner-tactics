@@ -1,6 +1,8 @@
 # Ashen Banner — Tactics of the Ember Vale
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-e4572e)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Alutmoon/ashen-banner-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Alutmoon/ashen-banner-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A complete turn-based tactics game in the browser: lead five heroes — Vanguard,
