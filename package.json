@@ -1,0 +1,1 @@
+{"description":"Ashen Banner — Tactics of the Ember Vale. A turn-based tactics game for the make.fun bounty.","license":"MIT","name":"ashen-banner-tactics","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
